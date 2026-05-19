@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_图层_1" data-name="图层 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #000;
+        stroke-width: 0px;
+      }
+    </style>
+  </defs>
+  <path class="cls-1" d="M2,2h-1c-.55,0-1,.45-1,1v1h1v-1h1v-1h0Z"/>
+  <polygon class="cls-1" points="1 6 0 6 0 8 1 8 1 6 1 6"/>
+  <polygon class="cls-1" points="1 10 0 10 0 12 1 12 1 10 1 10"/>
+  <path class="cls-1" d="M1,14H0v1c0,.55.45,1,1,1h1v-1h-1v-1h0Z"/>
+  <polygon class="cls-1" points="6 15 4 15 4 16 6 16 6 15 6 15"/>
+  <polygon class="cls-1" points="10 15 8 15 8 16 10 16 10 15 10 15"/>
+  <path class="cls-1" d="M14,14h-1v1h-1v1h1c.55,0,1-.45,1-1v-1h0Z"/>
+  <path class="cls-1" d="M15,0H4c-.55,0-1,.45-1,1v11c0,.55.45,1,1,1h11c.55,0,1-.45,1-1V1c0-.55-.45-1-1-1ZM15,8h-2.05c-.23-1.14-1.24-2-2.45-2-1.38,0-2.5,1.12-2.5,2.5s1.12,2.5,2.5,2.5c1.21,0,2.22-.86,2.45-2h2.05v3H4v-3.29l3.71-3.71h7.29v3ZM10.5,10c-.83,0-1.5-.67-1.5-1.5s.67-1.5,1.5-1.5,1.5.67,1.5,1.5-.67,1.5-1.5,1.5ZM15,4h-7.3c-.27,0-.52.11-.71.29l-3,3V1h11v3Z"/>
+</svg>

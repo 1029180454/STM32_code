@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_图层_1" data-name="图层 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #000;
+        stroke-width: 0px;
+      }
+    </style>
+  </defs>
+  <path class="cls-1" d="M.5,0h.5v1H0v-.5C0,.22.22,0,.5,0Z"/>
+  <path class="cls-1" d="M19.5,0h.5v1h-1v-.5C19,.22,19.22,0,19.5,0Z" transform="translate(20 -19) rotate(90)"/>
+  <path class="cls-1" d="M19.5,19h.5v1h-1v-.5c0-.28.22-.5.5-.5Z" transform="translate(39 39) rotate(180)"/>
+  <path class="cls-1" d="M.5,19h.5v1H0v-.5C0,19.22.22,19,.5,19Z" transform="translate(-19 20) rotate(-90)"/>
+  <rect class="cls-1" x="4" y="4" width="1" height="1"/>
+  <rect class="cls-1" x="5" y="5" width="1" height="1"/>
+  <rect class="cls-1" x="6" y="6" width="1" height="1"/>
+  <rect class="cls-1" x="1" y="1" width="1" height="1"/>
+  <rect class="cls-1" x="2" y="2" width="1" height="1"/>
+  <rect class="cls-1" x="3" y="3" width="1" height="1"/>
+  <rect class="cls-1" x="7" y="7" width="1" height="1"/>
+  <rect class="cls-1" x="8" y="8" width="1" height="1"/>
+  <rect class="cls-1" x="9" y="9" width="1" height="1"/>
+  <rect class="cls-1" x="10" y="10" width="1" height="1"/>
+  <rect class="cls-1" x="11" y="11" width="1" height="1"/>
+  <rect class="cls-1" x="12" y="12" width="1" height="1"/>
+  <rect class="cls-1" x="13" y="13" width="1" height="1"/>
+  <rect class="cls-1" x="14" y="14" width="1" height="1"/>
+  <rect class="cls-1" x="15" y="15" width="1" height="1"/>
+  <rect class="cls-1" x="16" y="16" width="1" height="1"/>
+  <rect class="cls-1" x="17" y="17" width="1" height="1"/>
+  <rect class="cls-1" x="18" y="18" width="1" height="1"/>
+  <rect class="cls-1" x="14" y="5" width="1" height="1" transform="translate(20 -9) rotate(90)"/>
+  <rect class="cls-1" x="15" y="4" width="1" height="1" transform="translate(20 -11) rotate(90)"/>
+  <rect class="cls-1" x="13" y="6" width="1" height="1" transform="translate(20 -7) rotate(90)"/>
+  <rect class="cls-1" x="17" y="2" width="1" height="1" transform="translate(20 -15) rotate(90)"/>
+  <rect class="cls-1" x="18" y="1" width="1" height="1" transform="translate(20 -17) rotate(90)"/>
+  <rect class="cls-1" x="16" y="3" width="1" height="1" transform="translate(20 -13) rotate(90)"/>
+  <rect class="cls-1" x="12" y="7" width="1" height="1" transform="translate(20 -5) rotate(90)"/>
+  <rect class="cls-1" x="11" y="8" width="1" height="1" transform="translate(20 -3) rotate(90)"/>
+  <rect class="cls-1" x="10" y="9" width="1" height="1" transform="translate(20 -1) rotate(90)"/>
+  <rect class="cls-1" x="9" y="10" width="1" height="1" transform="translate(20 1) rotate(90)"/>
+  <rect class="cls-1" x="8" y="11" width="1" height="1" transform="translate(20 3) rotate(90)"/>
+  <rect class="cls-1" x="7" y="12" width="1" height="1" transform="translate(20 5) rotate(90)"/>
+  <rect class="cls-1" x="6" y="13" width="1" height="1" transform="translate(20 7) rotate(90)"/>
+  <rect class="cls-1" x="5" y="14" width="1" height="1" transform="translate(20 9) rotate(90)"/>
+  <rect class="cls-1" x="4" y="15" width="1" height="1" transform="translate(20 11) rotate(90)"/>
+  <rect class="cls-1" x="3" y="16" width="1" height="1" transform="translate(20 13) rotate(90)"/>
+  <rect class="cls-1" x="2" y="17" width="1" height="1" transform="translate(20 15) rotate(90)"/>
+  <rect class="cls-1" x="1" y="18" width="1" height="1" transform="translate(20 17) rotate(90)"/>
+</svg>

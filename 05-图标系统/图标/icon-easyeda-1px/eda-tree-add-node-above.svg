@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 28.3.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="_图层_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 16 16" style="enable-background:new 0 0 16 16;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:#009900;}
+	.st1{fill:#1890FF;}
+	.st2{fill:#666666;}
+</style>
+<path class="st0" d="M10.5,4H12v1.5C12,5.8,12.2,6,12.5,6S13,5.8,13,5.5V4h1.5C14.8,4,15,3.8,15,3.5S14.8,3,14.5,3H13V1.5
+	C13,1.2,12.8,1,12.5,1S12,1.2,12,1.5V3h-1.5C10.2,3,10,3.2,10,3.5S10.2,4,10.5,4z"/>
+<path class="st1" d="M9,7h5c0.6,0,1,0.4,1,1v2c0,0.6-0.4,1-1,1H9c-0.6,0-1-0.4-1-1V8C8,7.4,8.4,7,9,7z"/>
+<g>
+	<rect x="5" y="1" class="st2" width="1" height="1"/>
+	<path class="st2" d="M3.7,4.7C4.5,4,5.5,4,6,4v1H5v1h1V5h1V4h1V3H7V2H6v1h0C5.4,3,4.2,3,3.1,3.9c-1.3,1.1-2,3.1-2,6
+		c0,0.3,0.2,0.5,0.5,0.5s0.5-0.2,0.5-0.5C2.1,7.3,2.6,5.6,3.7,4.7L3.7,4.7z"/>
+	<path class="st2" d="M14,12H9c-0.6,0-1,0.4-1,1v1H4v-4h4V9H4c-0.5,0-1,0.4-1,1v4c0,0.6,0.5,1,1,1h4c0,0.6,0.4,1,1,1h5
+		c0.6,0,1-0.5,1-1v-2C15,12.5,14.6,12,14,12z"/>
+</g>
+</svg>

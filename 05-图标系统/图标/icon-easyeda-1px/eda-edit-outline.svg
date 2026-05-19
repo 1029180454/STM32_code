@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_图层_1" data-name="图层 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <path d="M7,2v1h-1v-1h1M8,1h-3v3h3V1h0Z" fill="#000" stroke-width="0"/>
+  <path d="M3,6v1h-1v-1h1M4,5H1v3h3v-3h0Z" fill="#000" stroke-width="0"/>
+  <path d="M3,14v1h-1v-1h1M4,13H1v3h3v-3h0Z" fill="#000" stroke-width="0"/>
+  <path d="M15,2v1h-1v-1h1M16,1h-3v3h3V1h0Z" fill="#000" stroke-width="0"/>
+  <polygon points="13 2 8 2 8 3 13 3 13 2 13 2" fill="#000" stroke-width="0"/>
+  <polygon points="3 8 2 8 2 13 3 13 3 8 3 8" fill="#000" stroke-width="0"/>
+  <polygon points="5.65 2.65 3.15 5.15 3.85 5.85 6.35 3.35 5.65 2.65 5.65 2.65" fill="#000" stroke-width="0"/>
+  <path d="M9,7.34v7.53c0,.42.49.66.82.38l1.23-1.03.56,1.2c.23.5.83.72,1.33.48l.91-.42c.5-.23.72-.83.48-1.33l-.56-1.2,1.59-.28c.42-.07.56-.6.23-.88l-5.77-4.84c-.33-.27-.82-.04-.82.38ZM12.96,12.09c-.32.06-.5.41-.37.7l.83,1.79-.91.42-.83-1.79c-.14-.3-.52-.38-.77-.17l-.91.76v-5.37s4.11,3.45,4.11,3.45l-1.16.21Z" fill="#000" stroke-width="0"/>
+  <rect x="4" y="6" width="6" height="1" fill="#000" stroke-width="0"/>
+</svg>

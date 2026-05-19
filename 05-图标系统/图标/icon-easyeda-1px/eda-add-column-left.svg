@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 26.4.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.0" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 16 16" enable-background="new 0 0 16 16" xml:space="preserve">
+<g id="图层_1">
+	<g>
+		<path d="M6,1v1H5v1H4v0.5C4,3.78,3.78,4,3.5,4S3,3.78,3,3.5V3H2V2H1V1H6z"/>
+		<path d="M5,5H2C1.447,5,1,5.448,1,6v9c0,0.552,0.448,1,1,1h3c0.552,0,1-0.448,1-1V6C6,5.448,5.552,5,5,5z M2,15v-4h3v-1H2V6h3l0,9
+			H2z"/>
+	</g>
+	<g>
+		<path fill="#666666" d="M15,6l0,9H8V6H15 M15,5H8C7.447,5,7,5.448,7,6v9c0,0.552,0.448,1,1,1h7c0.552,0,1-0.448,1-1V6
+			C16,5.448,15.552,5,15,5L15,5z"/>
+		<polygon fill="#999999" points="15,10 12,10 12,6 11,6 11,10 8,10 8,11 11,11 11,15 12,15 12,11 15,11 		"/>
+	</g>
+</g>
+<g id="图层_2">
+</g>
+</svg>

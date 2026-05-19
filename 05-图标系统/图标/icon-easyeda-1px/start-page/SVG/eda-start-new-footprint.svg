@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 26.4.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.0" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 40 40" enable-background="new 0 0 40 40" xml:space="preserve">
+<g id="图层_1">
+	<g>
+		
+			<linearGradient id="矩形_33_00000003797189000530947640000016633666246237120694_" gradientUnits="userSpaceOnUse" x1="-2507.6458" y1="260.2708" x2="-2506.8125" y2="259.4375" gradientTransform="matrix(48 0 0 -48 120367 12493)">
+			<stop  offset="0" style="stop-color:#7BE0E6"/>
+			<stop  offset="1" style="stop-color:#2B9BA2"/>
+		</linearGradient>
+		<path id="矩形_33" fill="url(#矩形_33_00000003797189000530947640000016633666246237120694_)" d="M3.333,0h33.333
+			C38.508,0,40,1.492,40,3.333v33.333C40,38.508,38.508,40,36.667,40H3.333C1.492,40,0,38.508,0,36.667V3.333
+			C0,1.492,1.492,0,3.333,0z"/>
+		<g>
+			<path id="路径_26" fill="#FFFF00" d="M8.451,31.55v-4.125H5.976v4.95c0,0.913,0.74,1.653,1.653,1.653h0h4.95v-2.475
+				L8.451,31.55z M7.629,5.976c-0.913,0-1.653,0.74-1.653,1.653v0v4.95h2.475V8.453h4.125V5.976H7.629z M32.378,5.976h-4.95v2.475
+				h4.125v4.125h2.475V7.629c0-0.913-0.74-1.653-1.653-1.653c0,0-0.001,0-0.001,0H32.378z M31.553,27.425v4.125h-4.125v2.475h4.95
+				c0.913,0,1.653-0.74,1.653-1.653v0v-4.95L31.553,27.425z"/>
+			<g>
+				<path fill="#FFFFFF" d="M25.104,13.321H14.895c-0.869,0-1.574,0.705-1.574,1.574v10.209c0,0.869,0.705,1.574,1.574,1.574h10.209
+					c0.869,0,1.574-0.705,1.574-1.574V14.895C26.678,14.026,25.973,13.321,25.104,13.321z M17.33,15.996
+					c0,0.739-0.599,1.338-1.338,1.338c-0.739,0-1.338-0.599-1.338-1.338s0.599-1.338,1.338-1.338l0,0
+					C16.731,14.658,17.33,15.257,17.33,15.996L17.33,15.996z"/>
+				<rect x="5.833" y="14.492" fill="#FFFFFF" width="5.397" height="2.361"/>
+				<rect x="28.77" y="14.492" fill="#FFFFFF" width="5.397" height="2.361"/>
+				<rect x="5.833" y="18.819" fill="#FFFFFF" width="5.397" height="2.361"/>
+				<rect x="28.77" y="18.819" fill="#FFFFFF" width="5.397" height="2.361"/>
+				<rect x="5.833" y="23.148" fill="#FFFFFF" width="5.397" height="2.361"/>
+				<rect x="28.77" y="23.148" fill="#FFFFFF" width="5.397" height="2.361"/>
+				<rect x="14.491" y="28.77" fill="#FFFFFF" width="2.361" height="5.397"/>
+				<rect x="14.491" y="5.834" fill="#FFFFFF" width="2.361" height="5.397"/>
+				<rect x="18.819" y="28.77" fill="#FFFFFF" width="2.361" height="5.397"/>
+				<rect x="18.819" y="5.834" fill="#FFFFFF" width="2.361" height="5.397"/>
+				<rect x="23.148" y="28.77" fill="#FFFFFF" width="2.361" height="5.397"/>
+				<rect x="23.148" y="5.834" fill="#FFFFFF" width="2.361" height="5.397"/>
+			</g>
+		</g>
+	</g>
+</g>
+<g id="图层_2" display="none">
+</g>
+</svg>

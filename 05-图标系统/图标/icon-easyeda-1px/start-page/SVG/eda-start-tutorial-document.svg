@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 26.4.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.0" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 40 40" enable-background="new 0 0 40 40" xml:space="preserve">
+<g id="图层_1">
+	<g>
+		<linearGradient id="SVGID_1_" gradientUnits="userSpaceOnUse" x1="20.0302" y1="1.8318" x2="19.9529" y2="37.8077">
+			<stop  offset="0" style="stop-color:#FFAD8E"/>
+			<stop  offset="1" style="stop-color:#FF5D39"/>
+		</linearGradient>
+		<path fill="url(#SVGID_1_)" d="M31.106,2H8.894c-2.115,0-3.83,1.715-3.83,3.83v28.34c0,2.115,1.715,3.83,3.83,3.83h13.986
+			c1.016,0,1.99-0.404,2.708-1.122l8.227-8.227c0.718-0.718,1.122-1.692,1.122-2.708V5.83C34.936,3.715,33.222,2,31.106,2z
+			 M25.745,32.386v-3.577c0-0.421,0.345-0.766,0.766-0.766h3.577L25.745,32.386z M31.872,24.979h-5.362
+			c-2.114,0-3.83,1.716-3.83,3.83v6.128H8.894c-0.421,0-0.766-0.345-0.766-0.766V5.83c0-0.421,0.345-0.766,0.766-0.766h22.213
+			c0.421,0,0.766,0.345,0.766,0.766V24.979z"/>
+		
+			<linearGradient id="SVGID_00000181077569795486060330000009416164398159701687_" gradientUnits="userSpaceOnUse" x1="19.2525" y1="1.8301" x2="19.1752" y2="37.806">
+			<stop  offset="0" style="stop-color:#FFAD8E"/>
+			<stop  offset="1" style="stop-color:#FF5D39"/>
+		</linearGradient>
+		<path fill="url(#SVGID_00000181077569795486060330000009416164398159701687_)" d="M25.745,8.894H12.723
+			c-0.846,0-1.532,0.686-1.532,1.532c0,0.846,0.686,1.532,1.532,1.532h13.021c0.846,0,1.532-0.686,1.532-1.532
+			C27.277,9.579,26.591,8.894,25.745,8.894z"/>
+		
+			<linearGradient id="SVGID_00000153688007913266019080000016532047709851452579_" gradientUnits="userSpaceOnUse" x1="19.2657" y1="1.8301" x2="19.1883" y2="37.8061">
+			<stop  offset="0" style="stop-color:#FFAD8E"/>
+			<stop  offset="1" style="stop-color:#FF5D39"/>
+		</linearGradient>
+		<path fill="url(#SVGID_00000153688007913266019080000016532047709851452579_)" d="M25.745,15.021H12.723
+			c-0.846,0-1.532,0.686-1.532,1.532c0,0.846,0.686,1.532,1.532,1.532h13.021c0.846,0,1.532-0.686,1.532-1.532
+			C27.277,15.707,26.591,15.021,25.745,15.021z"/>
+		
+			<linearGradient id="SVGID_00000160149730622231337300000011916312242225501831_" gradientUnits="userSpaceOnUse" x1="16.2151" y1="1.8236" x2="16.1377" y2="37.7995">
+			<stop  offset="0" style="stop-color:#FFAD8E"/>
+			<stop  offset="1" style="stop-color:#FF5D39"/>
+		</linearGradient>
+		<path fill="url(#SVGID_00000160149730622231337300000011916312242225501831_)" d="M19.617,21.149h-6.894
+			c-0.846,0-1.532,0.686-1.532,1.532c0,0.846,0.686,1.532,1.532,1.532h6.894c0.846,0,1.532-0.686,1.532-1.532
+			C21.149,21.835,20.463,21.149,19.617,21.149z"/>
+		
+			<linearGradient id="SVGID_00000167360683165424245000000003195974219766455183_" gradientUnits="userSpaceOnUse" x1="17.7684" y1="1.8269" x2="17.691" y2="37.8028">
+			<stop  offset="0" style="stop-color:#FFAD8E"/>
+			<stop  offset="1" style="stop-color:#FF5D39"/>
+		</linearGradient>
+		<path fill="url(#SVGID_00000167360683165424245000000003195974219766455183_)" d="M20.383,31.872h-5.362
+			c-0.423,0-0.766,0.343-0.766,0.766c0,0.423,0.343,0.766,0.766,0.766h5.362c0.423,0,0.766-0.343,0.766-0.766
+			C21.149,32.215,20.806,31.872,20.383,31.872z"/>
+		
+			<linearGradient id="SVGID_00000099624247446566180380000008451242131300170685_" gradientUnits="userSpaceOnUse" x1="12.0237" y1="1.8146" x2="11.9464" y2="37.7905">
+			<stop  offset="0" style="stop-color:#FFAD8E"/>
+			<stop  offset="1" style="stop-color:#FF5D39"/>
+		</linearGradient>
+		<circle fill="url(#SVGID_00000099624247446566180380000008451242131300170685_)" cx="11.957" cy="32.638" r="0.766"/>
+	</g>
+</g>
+<g id="图层_2" display="none">
+</g>
+</svg>

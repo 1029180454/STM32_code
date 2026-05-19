@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 28.3.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="_图层_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 16 16" style="enable-background:new 0 0 16 16;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:#1890FF;}
+	.st1{fill:#666666;}
+	.st2{fill:#FF0000;}
+</style>
+<g>
+	<rect x="13" y="11" class="st0" width="1" height="1"/>
+	<rect x="10" y="12" class="st0" width="1" height="1"/>
+	<rect x="11" y="11" class="st0" width="1" height="1"/>
+	<path class="st0" d="M13,12h-1v1h-1v1h-1v-1H9v-1h1v-1H9c-0.6,0-1,0.4-1,1v2c0,0.6,0.4,1,1,1h5c0.6,0,1-0.4,1-1h-1v-1h-1V12z"/>
+	<rect x="14" y="12" class="st0" width="1" height="1"/>
+</g>
+<g>
+	<rect x="13" y="9" class="st0" width="1" height="1"/>
+	<rect x="10" y="8" class="st0" width="1" height="1"/>
+	<rect x="11" y="9" class="st0" width="1" height="1"/>
+	<path class="st0" d="M13,9h-1V8h-1V7h-1v1H9v1h1v1H9c-0.6,0-1-0.4-1-1V7c0-0.6,0.4-1,1-1h5c0.6,0,1,0.4,1,1h-1v1h-1V9z"/>
+	<rect x="14" y="8" class="st0" width="1" height="1"/>
+</g>
+<path class="st1" d="M8,8H5V5h2c0.6,0,1-0.4,1-1V2c0-0.5-0.4-1-1-1H2C1.5,1,1,1.5,1,2v2c0,0.6,0.5,1,1,1h2v8c0,0.6,0.4,1,1,1h3v-1H5
+	V9h3V8z"/>
+<g>
+	<rect x="10" y="8" class="st2" width="1" height="1"/>
+	<rect x="11" y="9" class="st2" width="1" height="1"/>
+	<rect x="13" y="11" class="st2" width="1" height="1"/>
+	<rect x="14" y="12" class="st2" width="1" height="1"/>
+	<rect x="14" y="8" class="st2" width="1" height="1"/>
+	<rect x="13" y="9" class="st2" width="1" height="1"/>
+	<rect x="12" y="10" class="st2" width="1" height="1"/>
+	<rect x="11" y="11" class="st2" width="1" height="1"/>
+	<rect x="10" y="12" class="st2" width="1" height="1"/>
+</g>
+</svg>

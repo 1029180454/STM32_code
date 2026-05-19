@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_图层_1" data-name="图层 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <path d="M11,2c1.1,0,2,.9,2,2v9c0,1.1-.9,2-2,2h-5V2h5M11,1h-5c-.55,0-1,.45-1,1v13c0,.55.45,1,1,1h5c1.66,0,3-1.34,3-3V4c0-1.66-1.34-3-3-3h0Z" fill="#000" stroke-width="0"/>
+  <path d="M15.5,8h-2c-.28,0-.5.22-.5.5s.22.5.5.5h2c.28,0,.5-.22.5-.5s-.22-.5-.5-.5h0Z" fill="#000" stroke-width="0"/>
+  <path d="M7.5,4H1.5c-.28,0-.5.22-.5.5s.22.5.5.5h6c.28,0,.5-.22.5-.5s-.22-.5-.5-.5h0Z" fill="#000" stroke-width="0"/>
+  <circle cx="8" cy="4.5" r="1" fill="#000" stroke-width="0"/>
+  <path d="M7.5,8H1.5c-.28,0-.5.22-.5.5s.22.5.5.5h6c.28,0,.5-.22.5-.5s-.22-.5-.5-.5h0Z" fill="#000" stroke-width="0"/>
+  <circle cx="8" cy="8.5" r="1" fill="#000" stroke-width="0"/>
+  <path d="M7.5,12H1.5c-.28,0-.5.22-.5.5s.22.5.5.5h6c.28,0,.5-.22.5-.5s-.22-.5-.5-.5h0Z" fill="#000" stroke-width="0"/>
+  <circle cx="8" cy="12.5" r="1" fill="#000" stroke-width="0"/>
+</svg>

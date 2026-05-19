@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_图层_1" data-name="图层 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <path d="M8.5,1C4.36,1,1,4.36,1,8.5s3.36,7.5,7.5,7.5,7.5-3.36,7.5-7.5S12.64,1,8.5,1ZM8.5,15c-3.58,0-6.5-2.92-6.5-6.5s2.92-6.5,6.5-6.5,6.5,2.92,6.5,6.5-2.92,6.5-6.5,6.5Z" fill="#000" stroke-width="0"/>
+  <rect x="6" y="5" width="1" height="7" rx=".5" ry=".5" fill="#000" stroke-width="0"/>
+  <rect x="10" y="5" width="1" height="7" rx=".5" ry=".5" fill="#000" stroke-width="0"/>
+</svg>
